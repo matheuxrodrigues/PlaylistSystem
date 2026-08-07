@@ -1,0 +1,27 @@
+# IntelliJ IDEA
+.idea/
+
+# Arquivos do projeto IntelliJ
+*.iml
+
+# Compilação
+out/
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.swp
+
+# Sistema Operacional
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
